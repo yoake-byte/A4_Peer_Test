@@ -1,0 +1,27 @@
+{
+"yu": {
+        "yu_dia3_1.wav": "start a ten minute timer for my break",
+        "yu_dia3_2.wav": "how much time is left",
+        "yu_dia4_1.wav": "start a five minute timer for the meeting and a two minute timer for my stretch",
+        "yu_dia4_2.wav": "cancel the stretch timer please",
+        "yu_dia9_1.wav": "where is the printing station and how much is color",
+        "yu_dia13_1.wav": "can i borrow a laptop",
+        "yu_dia13_2.wav": "what happens if i bring it back late",
+        "yu_dia17_1.wav": "i need a quiet room for two on friday at noon",
+        "yu_dia17_2.wav": "actually we will have eight people and we need a projector",
+        "yu_dia18_1.wav": "i want to book maple hall for a performance",
+        "yu_dia18_2.wav": "wednesday at one in the afternoon we need a stage and microphone",
+        "yu_dia18_3.wav": "yes for taylor can we have it for three hours"
+    },
+    "anusha": {
+        "anusha_dia2_1.wav": "set a timer for the oven",
+        "anusha_dia2_2.wav": "forty minutes",
+        "anusha_dia2_3.wav": "actually make it forty five",
+        "anusha_dia6_1.wav": "do you rent bikes",
+        "anusha_dia10_1.wav": "can i book a room with a stage for thirty people",
+        "anusha_dia10_2.wav": "okay maple hall works friday at five",
+        "anusha_dia10_3.wav": "yes for sam",
+        "anusha_dia11_1.wav": "a room for four with a tv screen on thursday at one",
+        "anusha_dia11_2.wav": "actually we need a projector instead"
+    }
+}
