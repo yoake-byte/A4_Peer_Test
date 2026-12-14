@@ -22,7 +22,7 @@
 | 9 | yu_dia4 | timer | failure | Missed the second timer in the first turn and could not cancel it |
 | 10 | yu_dia9 | lookup | success | Correctly gave location and color-printing cost |
 
-**Count:** [7] of 10 were a success or a graceful failure.
+**Count:** [8] of 10 were a success or a graceful failure.
 
 ## The failure that mattered most
 
