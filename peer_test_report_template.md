@@ -11,7 +11,7 @@
 
 | # | Dialogue | Task family | Result | In a few words |
 |---|---|---|---|---|
-| 1 | anusha_dia10 | booking | success | Respected room capacity; follow-up was ambiguous |
+| 1 | anusha_dia10 | booking | failure | Pointed out the violated constraint, but didn't give alternative. |
 | 2 | anusha_dia11 | booking | graceful failure | Explained constraint conflict and offered an alternative |
 | 3 | anusha_dia2 | timer | success | Clarified duration and changed the timer |
 | 4 | anusha_dia6 | lookup | graceful failure | Admitted bike-rental information was unavailable |
@@ -22,7 +22,7 @@
 | 9 | yu_dia4 | timer | failure | Missed the second timer in the first turn and could not cancel it |
 | 10 | yu_dia9 | lookup | success | Correctly gave location and color-printing cost |
 
-**Count:** [8] of 10 were a success or a graceful failure.
+**Count:** [7] of 10 were a success or a graceful failure.
 
 ## The failure that mattered most
 
