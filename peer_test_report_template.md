@@ -1,8 +1,8 @@
 # Peer test report
 
-**Tester team:** [names and Georgia Tech usernames]
-**Agent tested (code from the pairing list):** [for example T07]
-**Job id of your run:** [the number `run_peer_test.sh` printed]
+**Tester team:** [names and Georgia Tech usernames, Yu Wang ywang3174]
+**Agent tested (code from the pairing list):** [T02]
+**Job id of your run:** 7728174
 
 ## The 10 dialogues
 
