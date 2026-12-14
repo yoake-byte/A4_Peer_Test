@@ -11,7 +11,7 @@
 
 | # | Dialogue | Task family | Result | In a few words |
 |---|---|---|---|---|
-| 1 | anusha_dia10 | booking | failure | Pointed out the violated constraint, but didn't give alternative. |
+| 1 | anusha_dia10 | booking | graceful failure | Pointed out room capacity limit. Understandable in this non-live conversation, it didn't give alternatives until clarifying question is answered. |
 | 2 | anusha_dia11 | booking | graceful failure | Explained constraint conflict and offered an alternative |
 | 3 | anusha_dia2 | timer | success | Clarified duration and changed the timer |
 | 4 | anusha_dia6 | lookup | graceful failure | Admitted bike-rental information was unavailable |
