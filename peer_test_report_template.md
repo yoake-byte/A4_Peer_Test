@@ -1,15 +1,12 @@
 # Peer test report
 
-**Tester team:** [names and Georgia Tech usernames], Yu Wang ywang3174
+**Tester team:** Anusha Saha (asaha66), Yu Wang (ywang3174)
 
 **Agent tested (code from the pairing list):** T02
 
 **Job id of your run:** 7728174
 
 ## The 10 dialogues
-
-> One short line each. Task family: `timer`, `lookup` or `booking`. Result: `success`, `graceful failure` or `failure`.
-> Delete every line that starts with ">" before you submit.
 
 | # | Dialogue | Task family | Result | In a few words |
 |---|---|---|---|---|
@@ -24,7 +21,7 @@
 | 9 | yu_dia4 | timer | failure | Missed the second timer in the first turn and could not cancel it |
 | 10 | yu_dia9 | lookup | success | Correctly gave location and color-printing cost |
 
-**Count:** [8] of 10 were a success or a graceful failure.
+**Count:** 8 of 10 were a success or a graceful failure.
 
 ## The failure that mattered most
 
@@ -32,8 +29,8 @@ In #9 yu_dia4, the user asked for a 5-minute meeting timer and a 2-minute stretc
 
 ## One surprise
 
-One surprise was that while the agent's response style differed from ours, we found something bad based on our agent standard: In yu_dia18, it repeatedly asked for the group size instead of answering whether the booking could be for 3 hours, even though no constraint was violated.
+One surprise was that T02 asks for the group size before proposing any room, even when the room is named. In yu_dia18 our dialogue never gave a size, so it kept asking and did not answer whether the booking could be for 3 hours.
 
 ## If it would not run
 
-> Only if it applies. Say what failed and attach the `.out` and `.err` files; a TA will try the agent before any points change.
+Not applicable: the agent ran successfully (job 7728174), and all 21 turns were answered.
